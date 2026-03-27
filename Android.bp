@@ -49,6 +49,7 @@ cc_library_static {
     name: "libfft2d",
     host_supported: true,
     vendor_available: true,
+    product_available: true,
     sdk_version: "current",
     min_sdk_version: "30",
     srcs: [
